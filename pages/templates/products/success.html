@@ -1,0 +1,13 @@
+{% extends 'pages/base.html' %}
+{% block title %}Producto creado{% endblock %}
+
+{% block content %}
+  <div class="container mt-4">
+    <div class="alert alert-success" role="alert">
+      ¡Producto creado exitosamente!
+    </div>
+    <a href="{% url 'index' %}" class="btn btn-primary">
+      Volver a la lista de productos
+    </a>
+  </div>
+{% endblock %}
